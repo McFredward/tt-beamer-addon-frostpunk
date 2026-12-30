@@ -1,8 +1,7 @@
 # Frostpunk Add-on for TableTop Beamer
 
-Official Board Package add-on for **Frostpunk: The Board Game** in [TableTop Beamer](https://github.com/McFredward/TableTop-Beamer).
+Add-on for **Frostpunk: The Board Game** in [TableTop Beamer](https://github.com/McFredward/TableTop-Beamer).
 
-- **Format:** Board Package (`tt-beamer.board-package.v4`, zero custom code)
 - **Version:** `1.0.0`
 - **Includes:** Frostpunk board layout, hex zones, generator heat / blizzard animations, and audio effects.
 
